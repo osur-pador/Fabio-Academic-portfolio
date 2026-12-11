@@ -6,7 +6,7 @@ window.MEDIA = {
   tracking_video: { type: "youtube", id: "lv4ZkOueITE" },
   tracking_1: { type: "image", src: "assets/photos/tracking_1.jpeg", alt: "Robot following a person in a corridor" },
   tracking_2: { type: "image", src: "assets/photos/tracking_2.png", alt: "Camera view with detection box and head target point" },
-  tracking_plot_1: { type: "image", src: "assets/photos/tracking_plot_1.jpg", alt: "Pan-tilt centering error over time" },
+  tracking_plot_1: { type: "image", src: "assets/photos/tracking_plot_11.jpg", alt: "Pan-tilt centering error over time" },
   tracking_plot_2: { type: "image", src: "assets/photos/tracking_plot_2.jpg", alt: "Robot–person distance versus reference" },
 
   reid_video: { type: "youtube", id: "5x6p-5X7C5c" },
@@ -16,8 +16,8 @@ window.MEDIA = {
 
   fall_video: { type: "youtube", id: "CR4WhRVbSPc" },
   fall_1: { type: "image", src: "assets/photos/fall_1.png", alt: "Pose skeleton during a controlled fall" },
-  fall_2: { type: "image", src: "assets/photos/fall_2.png", alt: "Fall alert raised on the robot" },
-  fall_plot: { type: "image", src: "assets/photos/fall_plot.jpg", alt: "Model comparison or confusion matrix" },
+  fall_2: { type: "image", src: "assets/photos/fall_22.png", alt: "Fall alert raised on the robot" },
+  fall_plot: { type: "image", src: "assets/photos/fall_plot_2.jpg", alt: "Model comparison or confusion matrix" },
 
   hw_1: { type: "image", src: "assets/photos/hw_1.png", alt: "Chassis and drive train" },
   hw_2: { type: "image", src: "assets/photos/hw_2.jpeg", alt: "3D-printed pan-tilt head" },
