@@ -1,13 +1,3 @@
-/* =====================================================================
-   MEDIA CONFIG — the only file you need to edit to add photos/videos.
-
-   Image:   { type: "image",   src: "assets/photos/robot-front.jpg", alt: "..." }
-   YouTube: { type: "youtube", id: "dQw4w9WgXcQ" }   // ID from youtu.be/<ID>
-   Local:   { type: "video",   src: "assets/videos/clip.mp4" }  // short clips only
-
-   Leave src / id empty ("") to keep the placeholder frame.
-   ===================================================================== */
-
 window.MEDIA = {
   portrait: { type: "image", src: "assets/photos/portrait.jpg", alt: "Fabio Nicolás Osorio Castañeda" },
 
@@ -25,9 +15,9 @@ window.MEDIA = {
   reid_3: { type: "image", src: "assets/photos/reid_3.png", alt: "Target re-identified with the same ID" },
 
   fall_video: { type: "youtube", id: "CR4WhRVbSPc" },
-  fall_1: { type: "image", src: "assets/photos/fall_1.jpg", alt: "Pose skeleton during a controlled fall" },
-  fall_2: { type: "image", src: "assets/photos/fall_2.jpg", alt: "Fall alert raised on the robot" },
-  fall_plot: { type: "image", src: "assets/photos/fall_plot.png", alt: "Model comparison or confusion matrix" },
+  fall_1: { type: "image", src: "assets/photos/fall_1.png", alt: "Pose skeleton during a controlled fall" },
+  fall_2: { type: "image", src: "assets/photos/fall_2.png", alt: "Fall alert raised on the robot" },
+  fall_plot: { type: "image", src: "assets/photos/fall_plot.jpg", alt: "Model comparison or confusion matrix" },
 
   hw_1: { type: "image", src: "assets/photos/hw_1.png", alt: "Chassis and drive train" },
   hw_2: { type: "image", src: "assets/photos/hw_2.jpeg", alt: "3D-printed pan-tilt head" },
