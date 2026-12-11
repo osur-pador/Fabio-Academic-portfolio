@@ -6,8 +6,8 @@ window.MEDIA = {
   tracking_video: { type: "youtube", id: "lv4ZkOueITE" },
   tracking_1: { type: "image", src: "assets/photos/tracking_1.jpeg", alt: "Robot following a person in a corridor" },
   tracking_2: { type: "image", src: "assets/photos/tracking_2.png", alt: "Camera view with detection box and head target point" },
-  tracking_plot_1: { type: "image", src: "assets/photos/tracking_plot_1.png", alt: "Pan-tilt centering error over time" },
-  tracking_plot_2: { type: "image", src: "assets/photos/tracking_plot_2.png", alt: "Robot–person distance versus reference" },
+  tracking_plot_1: { type: "image", src: "assets/photos/tracking_plot_1.jpg", alt: "Pan-tilt centering error over time" },
+  tracking_plot_2: { type: "image", src: "assets/photos/tracking_plot_2.jpg", alt: "Robot–person distance versus reference" },
 
   reid_video: { type: "youtube", id: "5x6p-5X7C5c" },
   reid_1: { type: "image", src: "assets/photos/reid_1.png", alt: "Target identity before occlusion" },
