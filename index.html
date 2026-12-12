@@ -35,7 +35,9 @@
     <div class="hero__text">
       <p class="eyebrow">M.Sc. Mechatronics Engineering · Universidad Militar Nueva Granada · Bogotá</p>
       <h1>Small mobile robots that see, follow and look after people.</h1>
-      <p class="lede">I design and build embedded robotic systems end to end: perception on edge GPUs, control on microcontrollers, and the mechanical and electronic hardware that ties them together. My thesis robot follows a target person, keeps track of who they are through occlusions, and detects falls on board.</p>
+      <p class="lede">I design and build embedded robotic systems end to end: perception on edge GPUs, control on microcontrollers, and the mechanical and electronic hardware that ties them together. The mobile robots I have developed include differential-drive and tracked platforms and a mobile robot with a robotic arm, and I work with small language models such as Qwen and Llama on embedded hardware. My master's degree final project is a robot that follows a target person, keeps track of who they are through occlusions, and detects falls on board.</p>
+      <p class="lede">Separately, I have built a standalone voice-controlled robotic arm that combines Whisper speech recognition with a small language model (Qwen).</p>
+      <p class="lede">All of this work, from the main projects to the smaller ones, was carried out within research projects of the <a class="link" href="https://scienti.minciencias.gov.co/gruplac/jsp/visualiza/visualizagr.jsp?nro=00000000001843" target="_blank" rel="noopener">DAVINCI research group</a> at Universidad Militar Nueva Granada, including the high-impact project ING-4307.</p>
       <div class="hero__actions">
         <a class="btn" href="assets/Fabio_Osorio_CV_3.pdf" target="_blank" rel="noopener">Download CV</a>
         <a class="btn btn--ghost" href="https://scholar.google.com/citations?user=je9k5GcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
@@ -62,6 +64,7 @@
       <div class="split">
         <div class="media" data-slot="platform_robot" data-label="Photo · Full robot, front or 3/4 view" style="--ratio: 4/3"></div>
         <div>
+          <p>Robotic development carried out within the framework of the high-impact research project ING-4307, “Design of a residential mobile intelligent agent for basic personal care, based on a visual description model”, of the <a class="link" href="https://scienti.minciencias.gov.co/gruplac/jsp/visualiza/visualizagr.jsp?nro=00000000001843" target="_blank" rel="noopener">DAVINCI research group</a> at Universidad Militar Nueva Granada.</p>
           <p>One mobile platform hosts the three modules below. Heavy perception runs on the Jetson in a separate process so the camera and decision loop never block; the ESP32 receives target offsets over serial and closes the loop on the pan-tilt head and the drive wheels.</p>
           <figure class="diagram" aria-label="System architecture: RealSense camera to Jetson Orin perception modules, serial link to ESP32, which drives the pan-tilt head and the base motors.">
             <svg viewBox="0 0 540 300" role="img">
@@ -99,7 +102,7 @@
     <div class="wrap">
       <div class="section__head">
         <span class="index">01</span>
-        <h2>Person-following robotic system</h2>
+        <h2>Person-following robotic system <span class="tag">ING-4307</span></h2>
       </div>
       <div class="module">
         <div class="module__text">
@@ -129,7 +132,7 @@
     <div class="wrap">
       <div class="section__head">
         <span class="index">02</span>
-        <h2>Target re-identification module</h2>
+        <h2>Target re-identification module <span class="tag">ING-4307</span></h2>
       </div>
       <div class="module module--flip">
         <div class="module__text">
@@ -156,7 +159,7 @@
     <div class="wrap">
       <div class="section__head">
         <span class="index">03</span>
-        <h2>Fall detection module <span class="tag">In progress</span></h2>
+        <h2>Fall detection module <span class="tag">ING-4307</span> <span class="tag">In progress</span></h2>
       </div>
       <div class="module">
         <div class="module__text">
@@ -205,6 +208,7 @@
         <span class="index">05</span>
         <h2>Other work</h2>
       </div>
+      <p class="section__intro">Smaller projects and collaborations developed as part of the research activity of the DAVINCI research group at Universidad Militar Nueva Granada.</p>
       <div class="cards">
         <article class="card card--wide">
           <div class="media" data-slot="other_uis" data-label="Social navigation robot" style="--ratio: 16/10"></div>
@@ -278,7 +282,7 @@
   <div class="wrap footer__inner">
     <div>
       <p class="footer__name">Fabio Nicolás Osorio Castañeda</p>
-      <p class="footer__meta">Bogotá, Colombia · Applying for Ph.D. study, Fall 2027</p>
+      <p class="footer__meta">Bogotá, Colombia · DAVINCI Research Group, UMNG · Applying for Ph.D. study, Fall 2027</p>
     </div>
     <div class="footer__links">
       <a href="mailto:nicosorio93@gmail.com">Email</a>
