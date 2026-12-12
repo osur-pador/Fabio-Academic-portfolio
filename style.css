@@ -212,25 +212,31 @@ p { margin: 0 0 var(--space-4); }
   .pubs li { grid-template-columns: 1fr; gap: var(--space-1); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- uniform image frames: scaled to fit, never cropped ---------- */
 .media:has(> img),
 .media:has(> video) {
-  aspect-ratio: auto;
+  aspect-ratio: var(--ratio, 16/9);
   min-height: 0;
 }
 
 .media > img,
 .media > video {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: contain;
+  background: var(--surface);
+}
+
+.card--wide .media:has(> img) {
+  aspect-ratio: var(--ratio, 16/10);
+  min-height: 0;
 }
 
 .grid-2,
 .grid-3,
 .gallery {
-  align-items: start;
-}
-.card--wide .media:has(> img) {
-  aspect-ratio: auto;
-  min-height: 0;
+  align-items: stretch;
 }
